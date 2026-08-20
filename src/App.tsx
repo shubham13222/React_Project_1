@@ -1,5 +1,6 @@
 
 import Header from './components/Header'
+import LoginPage from './features/authentication/login-page/LoginPage'
 import Dashboard from './features/dashboard/components/Dashboard'
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       userName = 'Shubham'/>
 
       <Dashboard />
+      <LoginPage />
     </div>
   )
 }
